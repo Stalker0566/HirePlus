@@ -1,0 +1,37 @@
+# ------- OS files ------
+.DS_Store
+Thumbs.db
+
+# ------- IDEs ---------
+.idea/
+.vscode/
+*.iml
+
+# ------- WEB/API -------
+/hireplus-web/vendor/
+/hireplus-web/frontend/web/assets/*
+/hireplus-web/backend/web/assets/*
+/hireplus-web/api/web/assets/*
+
+# -------- Runtime folders ------
+/hireplus-web/frontend/runtime/
+/hireplus-web/backend/runtime/
+/hireplus-web/api/runtime/
+/hireplus-web/console/runtime/
+
+# ----------- Local Configs ------
+*-local.php
+.env
+
+# ================================
+# ======= ANDROID AMSI ===========
+/hireplus-android/.gradle/
+/hireplus-android/build/
+/hireplus-android/app/build/
+
+# -------- local paths for Android SDK ---
+/hireplus-android/local.properties
+
+# ------- Compiled apps --------
+*.apk
+*.aab
